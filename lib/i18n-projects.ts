@@ -342,6 +342,16 @@ export const azProjectContent: Record<string, string> = {
     "Diff ölçüsü məhdudlaşdırılıb, ona görə böyük dəyişiklik böyük hesab yaratmır.",
   "Explore project":
     "Layihəyə bax",
+  "This page doesn't exist":
+    "Belə səhifə yoxdur",
+  "The link may be broken, or the page has moved. Here is everything that does exist:":
+    "Link səhv ola bilər və ya səhifənin yeri dəyişib. Mövcud olan hər şey buradadır:",
+  "No such file or directory":
+    "Belə fayl və ya qovluq yoxdur",
+  "Back to home":
+    "Ana səhifəyə qayıt",
+  "See projects":
+    "Layihələrə bax",
   "Back to projects":
     "Layihələrə qayıt",
   "The problem":
