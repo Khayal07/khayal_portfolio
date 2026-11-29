@@ -130,8 +130,8 @@ export const azProjectContent: Record<string, string> = {
     "Multi-agent sistemlərin münaqişələri necə həll etdiyi ilə maraqlananlar",
   "Trip request":
     "Səyahət sorğusu",
-  "City, dates (up to 5 days), budget, group size and interests.":
-    "Şəhər, tarixlər (5 günə qədər), büdcə, qrup ölçüsü və maraqlar.",
+  "City, dates (up to 7 days), budget, group size and interests.":
+    "Şəhər, tarixlər (7 günə qədər), büdcə, qrup ölçüsü və maraqlar.",
   "Interest proposes":
     "Interest təklif edir",
   "The LLM suggests real places and activities that match the interests.":
@@ -160,6 +160,8 @@ export const azProjectContent: Record<string, string> = {
     "Yalnız baxış üçün paylaşma linkləri",
   "EN / AZ interface; agents reply in the selected language":
     "EN / AZ interfeys; agentlər seçilmiş dildə cavab verir",
+  "Click a stop in the itinerary and the map flies to it":
+    "Marşrutda bir yerə kliklə, xəritə ora uçur",
   "agents":
     "agent",
   "negotiation rounds max":
@@ -174,6 +176,8 @@ export const azProjectContent: Record<string, string> = {
     "OpenAI işləməyəndə sistem OpenRouter-ə keçir və bunu agent çatında açıq deyir.",
   "The budget simulator only trims approved stops and never invents new places.":
     "Büdcə simulyatoru yalnız təsdiqlənmiş dayanacaqları çıxarır, heç vaxt yeni yer uydurmur.",
+  "On Vercel the agents run inside the streaming request and every message goes through Postgres, so any server instance can serve the live stream.":
+    "Vercel-də agentlər stream sorğusunun içində işləyir və hər mesaj Postgres-dən keçir, ona görə canlı axını istənilən server nüsxəsi verə bilir.",
   "Plan studying abroad with numbers you can trace to a source.":
     "Xaricdə təhsili mənbəyinə qədər izlənə bilən rəqəmlərlə planla.",
   "Students compare universities by headline tuition, but the real cost includes living, insurance, visa and transport, and scholarships change the picture completely. The information is scattered, and AI tools often make figures up.":

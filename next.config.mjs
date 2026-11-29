@@ -49,6 +49,10 @@ const nextConfig = {
     // Next 16 only allows quality 75 by default; screenshots use 90
     qualities: [75, 90],
   },
+  async redirects() {
+    // The project was renamed from Voyagent; keep old links working
+    return [{ source: "/projects/voyagent", destination: "/projects/parleyway", permanent: true }];
+  },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
   },

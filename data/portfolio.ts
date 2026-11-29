@@ -111,7 +111,7 @@ export const portfolio = {
     stack: ["Python", "FastAPI", "LangChain", "PostgreSQL", "pgvector", "ChromaDB", "Docker", "Next.js", "scikit-learn"],
     paragraphs: [
       "I'm a Computer Engineering student at ASOIU and a graduate of the Div Academy AI Engineering program. I build AI systems end to end: retrieval pipelines, multi-agent backends, and the APIs and interfaces around them.",
-      "Recent work includes Voyagent, where four agents plan a trip together and stream their progress over SSE; Study Cost Planner, a multi-agent cost estimator grounded in cited sources; and MemoryLens, a semantic search engine that finds media from vague descriptions. My default stack is Python, FastAPI, PostgreSQL with pgvector, and Docker.",
+      "Recent work includes Parleyway, where four agents plan a trip together and stream their progress over SSE; Study Cost Planner, a multi-agent cost estimator grounded in cited sources; and MemoryLens, a semantic search engine that finds media from vague descriptions. My default stack is Python, FastAPI, PostgreSQL with pgvector, and Docker.",
       "Right now I'm strengthening the math behind machine learning at AI Academy and I'm open to AI engineering roles and projects.",
     ],
   },
@@ -319,12 +319,13 @@ export const portfolio = {
       category: "AI Tools & Applications",
     },
     {
-      slug: "voyagent",
-      title: "Voyagent — AI Multi-Agent Travel Planner",
+      slug: "parleyway",
+      title: "Parleyway — AI Multi-Agent Travel Planner",
       description:
         "Four agents plan a trip together: Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner builds the timed route. The negotiation streams live over SSE onto an interactive map.",
-      tech: ["FastAPI", "React", "PostgreSQL", "SSE", "Leaflet", "OpenStreetMap", "Docker"],
-      github: "https://github.com/Khayal07/Voyagent-",
+      tech: ["FastAPI", "React", "PostgreSQL", "SSE", "Leaflet", "OpenStreetMap", "Vercel"],
+      github: "https://github.com/Khayal07/Parleyway",
+      demo: "https://parleyway.vercel.app",
       diagram: {
         nodes: [
           { id: "f", label: "trip form", x: 6, y: 89 },

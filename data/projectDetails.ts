@@ -162,7 +162,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
     run: "docker compose up --build",
   },
 
-  voyagent: {
+  parleyway: {
     tagline: "Four AI agents negotiate your trip, and you watch them do it.",
     problem:
       "Planning a trip means balancing interests, a budget and a realistic daily schedule at once. Single-prompt AI planners often ignore the budget or pack a day with places that are too far apart.",
@@ -176,7 +176,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
     steps: [
       {
         title: "Trip request",
-        text: "City, dates (up to 5 days), budget, group size and interests.",
+        text: "City, dates (up to 7 days), budget, group size and interests.",
         lit: ["f", "o"],
         flow: [[["f", "o"]]],
       },
@@ -212,17 +212,19 @@ export const projectDetails: Record<string, ProjectDetails> = {
       "Drag-and-drop itinerary editing with automatic re-timing",
       "Read-only share links",
       "EN / AZ interface; agents reply in the selected language",
+      "Click a stop in the itinerary and the map flies to it",
     ],
     metrics: [
       { value: "4", label: "agents" },
       { value: "2", label: "negotiation rounds max" },
-      { value: "5", label: "days per trip" },
+      { value: "7", label: "days per trip" },
       { value: "3", label: "Docker services" },
     ],
     decisions: [
       "Cost and distance checks run in code; the LLM only writes proposals and short messages, which keeps token cost low.",
       "If OpenAI fails, the system switches to OpenRouter and says so openly in the agent chat.",
       "The budget simulator only trims approved stops and never invents new places.",
+      "On Vercel the agents run inside the streaming request and every message goes through Postgres, so any server instance can serve the live stream.",
     ],
     run: "docker compose up --build",
   },
