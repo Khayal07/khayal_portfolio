@@ -213,6 +213,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
       "Read-only share links",
       "EN / AZ interface; agents reply in the selected language",
       "Click a stop in the itinerary and the map flies to it",
+      "Landing page with an animated sample negotiation that plays when it scrolls into view",
     ],
     metrics: [
       { value: "4", label: "agents" },
@@ -225,6 +226,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
       "If OpenAI fails, the system switches to OpenRouter and says so openly in the agent chat.",
       "The budget simulator only trims approved stops and never invents new places.",
       "On Vercel the agents run inside the streaming request and every message goes through Postgres, so any server instance can serve the live stream.",
+      "A public demo spends real LLM money, so daily trip caps and rate limits are stored in the database and survive restarts.",
     ],
     run: "docker compose up --build",
   },

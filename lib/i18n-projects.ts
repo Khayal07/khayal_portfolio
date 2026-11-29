@@ -162,6 +162,8 @@ export const azProjectContent: Record<string, string> = {
     "EN / AZ interfeys; agentlər seçilmiş dildə cavab verir",
   "Click a stop in the itinerary and the map flies to it":
     "Marşrutda bir yerə kliklə, xəritə ora uçur",
+  "Landing page with an animated sample negotiation that plays when it scrolls into view":
+    "Ekrana gələndə oynayan animasiyalı nümunə danışıqlı landing səhifəsi",
   "agents":
     "agent",
   "negotiation rounds max":
@@ -178,6 +180,8 @@ export const azProjectContent: Record<string, string> = {
     "Büdcə simulyatoru yalnız təsdiqlənmiş dayanacaqları çıxarır, heç vaxt yeni yer uydurmur.",
   "On Vercel the agents run inside the streaming request and every message goes through Postgres, so any server instance can serve the live stream.":
     "Vercel-də agentlər stream sorğusunun içində işləyir və hər mesaj Postgres-dən keçir, ona görə canlı axını istənilən server nüsxəsi verə bilir.",
+  "A public demo spends real LLM money, so daily trip caps and rate limits are stored in the database and survive restarts.":
+    "Açıq demo real LLM pulu xərcləyir, ona görə gündəlik səyahət limitləri və sorğu limitləri bazada saxlanır və restartdan sonra da qalır.",
   "Plan studying abroad with numbers you can trace to a source.":
     "Xaricdə təhsili mənbəyinə qədər izlənə bilən rəqəmlərlə planla.",
   "Students compare universities by headline tuition, but the real cost includes living, insurance, visa and transport, and scholarships change the picture completely. The information is scattered, and AI tools often make figures up.":
