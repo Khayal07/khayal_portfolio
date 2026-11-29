@@ -326,6 +326,11 @@ export const portfolio = {
       tech: ["FastAPI", "React", "PostgreSQL", "SSE", "Leaflet", "OpenStreetMap", "Vercel"],
       github: "https://github.com/Khayal07/Parleyway",
       demo: "https://parleyway.vercel.app",
+      images: [
+        "/projects/parleyway.jpg",
+        "/projects/parleyway-negotiation.jpg",
+        "/projects/parleyway-landing.jpg",
+      ],
       diagram: {
         nodes: [
           { id: "f", label: "trip form", x: 6, y: 89 },
