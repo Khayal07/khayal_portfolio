@@ -145,6 +145,17 @@ export const portfolio = {
   certifications: [
     // Newest first: add each new certificate at the top of this list.
     {
+      id: "anthropic-building-with-the-claude-api",
+      title: "Building with the Claude API",
+      issuer: "Anthropic",
+      platform: "Anthropic",
+      issueDate: "Dec 2026",
+      credentialId: "8012af1f331683eb3c8b8135f60ee988",
+      pdfUrl: "/certificates/anthropic-building-with-the-claude-api.pdf",
+      verifyUrl: "https://academy.claude.com/verify/8012af1f331683eb3c8b8135f60ee988",
+      skills: ["Claude API", "Prompt Engineering", "Prompt Evaluation", "Tool Use", "RAG", "MCP", "Prompt Caching", "Agents & Workflows"],
+    },
+    {
       id: "anthropic-claude-code-in-action",
       title: "Claude Code in Action",
       issuer: "Anthropic",
