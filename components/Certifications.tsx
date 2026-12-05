@@ -6,9 +6,9 @@ import { portfolio } from "@/data/portfolio";
 import { SectionHeading } from "@/components/SectionHeading";
 import { useI18n } from "@/components/LanguageProvider";
 
-type Platform = "All" | "Kaggle" | "HackerRank";
+type Platform = "All" | "Anthropic" | "Kaggle" | "HackerRank";
 
-const TABS: Platform[] = ["All", "Kaggle", "HackerRank"];
+const TABS: Platform[] = ["All", "Anthropic", "Kaggle", "HackerRank"];
 
 const INITIAL_COUNT = 4;
 

@@ -53,7 +53,7 @@ export interface Certification {
   id: string;
   title: string;
   issuer: string;
-  platform: "HackerRank" | "Kaggle";
+  platform: "HackerRank" | "Kaggle" | "Anthropic";
   issueDate: string;
   credentialId?: string;
   /** PDF path, or undefined when the credential is an image */
@@ -143,6 +143,18 @@ export const portfolio = {
     },
   ] satisfies Education[],
   certifications: [
+    // Newest first: add each new certificate at the top of this list.
+    {
+      id: "anthropic-claude-code-in-action",
+      title: "Claude Code in Action",
+      issuer: "Anthropic",
+      platform: "Anthropic",
+      issueDate: "Dec 2026",
+      credentialId: "30a3319e7ab46e13fbe1f39c35e1bdc4",
+      pdfUrl: "/certificates/anthropic-claude-code-in-action.pdf",
+      verifyUrl: "https://academy.claude.com/verify/30a3319e7ab46e13fbe1f39c35e1bdc4",
+      skills: ["Claude Code", "Agentic Coding", "Plan Mode", "Hooks", "Permission Modes", "GitHub Actions", "Headless Automation"],
+    },
     {
       id: "kaggle-intermediate-machine-learning",
       title: "Intermediate Machine Learning",
