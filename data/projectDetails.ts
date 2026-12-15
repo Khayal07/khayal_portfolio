@@ -421,4 +421,74 @@ export const projectDetails: Record<string, ProjectDetails> = {
     ],
     run: "pip install git+https://github.com/Khayal07/Smart-Git-CLI.git",
   },
+
+  "fixtora": {
+    tagline: "A tournament manager in plain Java: fixtures, live standings and a knockout, with a web app on top.",
+    problem:
+      "Small leagues between friends, schools or clubs are often run on paper or in a spreadsheet. Working out who plays whom, adding up points and breaking ties by hand is slow and easy to get wrong, and a wrong table starts arguments.",
+    audience: [
+      "Organizers of school, office or friends' football and FIFA leagues",
+      "Clubs running a small round-robin league with a playoff",
+      "Java learners who want to see core OOP in a complete, working project",
+    ],
+    idea:
+      "Fixtora was my Java course project, so the core uses only core Java: classes, inheritance, interfaces, ArrayList, LinkedList, arrays and custom exceptions, with no frameworks or external libraries. One Tournament class makes every change, and both a console menu and a web app talk to it. The web layer uses the HTTP server built into the JDK and a React front end.",
+    steps: [
+      {
+        title: "Add teams",
+        text: "Teams are added by name; a duplicate name is rejected with a custom exception.",
+        lit: ["t"],
+        flow: [],
+      },
+      {
+        title: "Build the fixtures",
+        text: "The circle method pairs every team with every other team once and gives a BYE when the count is odd.",
+        lit: ["c"],
+        flow: [[["t", "c"]]],
+      },
+      {
+        title: "Play from a queue",
+        text: "Upcoming matches wait in a LinkedList used as a queue; each result is checked before it is saved.",
+        lit: ["q", "r"],
+        flow: [[["c", "q"]], [["q", "r"]]],
+      },
+      {
+        title: "Standings and head-to-head",
+        text: "A hand-written bubble sort orders the table by points, goal difference and goals scored; a 2D array keeps every head-to-head score.",
+        lit: ["s", "h"],
+        flow: [[["r", "s"], ["r", "h"]]],
+      },
+      {
+        title: "Knockout",
+        text: "The top 4 play two semi-finals and a final; penalties decide a level match.",
+        lit: ["k"],
+        flow: [[["s", "k"]]],
+      },
+      {
+        title: "Web app",
+        text: "The JDK's HTTP server sends the state as JSON to a React app with animated standings, a heatmap and a bracket.",
+        lit: ["w", "u"],
+        flow: [[["r", "w"]], [["w", "u"]]],
+      },
+    ],
+    features: [
+      "Round-robin fixtures by the circle method, with a BYE when the team count is odd",
+      "Standings by points, then goal difference, then goals scored, sorted with a hand-written bubble sort",
+      "Head-to-head grid stored in a 2D array and shown as a heatmap",
+      "Top-4 knockout where penalties decide a level match",
+      "Football (3-1-0) or basketball (2-0, no draws) rules through one ScoringRule interface",
+      "Wrong input never crashes it: custom checked exceptions become clear messages in the console and the web app",
+    ],
+    metrics: [
+      { value: "35", label: "Java classes" },
+      { value: "0", label: "external Java libraries" },
+      { value: "2", label: "ways to play: console and web" },
+    ],
+    decisions: [
+      "Only the Tournament class changes the state; the console and the web server just ask it, so both always agree.",
+      "Fixture generation and sorting are written by hand instead of library calls, so every step can be explained.",
+      "The React build is committed, so running the project needs only Java, not Node.js.",
+    ],
+    run: "javac -d bin $(find src -name \"*.java\") && java -cp bin app.Main --web",
+  },
 };

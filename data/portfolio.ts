@@ -32,7 +32,8 @@ export interface Project {
 export type ProjectCategory = 
   | "AI & Agentic Systems" 
   | "AI Tools & Applications" 
-  | "Machine Learning & Analytics";
+  | "Machine Learning & Analytics"
+  | "Software Engineering";
 
 export interface NavItem {
   label: string;
@@ -435,6 +436,35 @@ export const portfolio = {
       },
       category: "AI Tools & Applications",
     },
+    {
+      slug: "fixtora",
+      title: "Fixtora — Tournament Manager in Java",
+      description:
+        "Tournament manager in plain Java: round-robin fixtures by the circle method, live standings, a head-to-head grid and a top-4 knockout decided by penalties. The JDK's built-in HTTP server feeds a React web app, with no frameworks or external libraries in Java.",
+      tech: ["Java 17", "OOP", "JDK HttpServer", "React", "TypeScript", "Tailwind"],
+      github: "https://github.com/Khayal07/fixtora",
+      images: [
+        "/projects/fixtora.jpg",
+        "/projects/fixtora-knockout.jpg",
+        "/projects/fixtora-head-to-head.jpg",
+      ],
+      diagram: {
+        nodes: [
+          { id: "t", label: "teams", x: 6, y: 20 },
+          { id: "c", label: "circle method", x: 70, y: 20, accent: true },
+          { id: "q", label: "LinkedList queue", x: 176, y: 20 },
+          { id: "s", label: "bubble sort", x: 6, y: 84 },
+          { id: "r", label: "results", x: 110, y: 84 },
+          { id: "h", label: "head-to-head", x: 200, y: 84 },
+          { id: "k", label: "top-4 knockout", x: 6, y: 148 },
+          { id: "w", label: "JDK HttpServer", x: 110, y: 148 },
+          { id: "u", label: "React UI", x: 226, y: 148 },
+        ],
+        edges: [["t", "c"], ["c", "q"], ["q", "r"], ["r", "s"], ["r", "h"], ["s", "k"], ["r", "w"], ["w", "u"]],
+        caption: "plain Java core · no external libraries",
+      },
+      category: "Software Engineering",
+    },
   ] satisfies Project[],
 };
 
@@ -442,4 +472,5 @@ export const projectCategories: ProjectCategory[] = [
   "AI & Agentic Systems",
   "AI Tools & Applications",
   "Machine Learning & Analytics",
+  "Software Engineering",
 ];

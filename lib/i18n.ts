@@ -111,6 +111,11 @@ export const azContent: Record<string, string> = {
   "Smart Git CLI": "Smart Git CLI",
   "A lightweight developer CLI tool that inspects local git diffs to automatically generate structured Conventional Commit messages and release notes using LLM automation.":
     "Lokal git diff-lərini analiz edib LLM avtomatlaşdırması ilə strukturlaşdırılmış Conventional Commit mesajları və buraxılış qeydləri avtomatik yaradan yüngül developer CLI alətidir.",
+  "Software Engineering": "Proqram Mühəndisliyi",
+  "Fixtora — Tournament Manager in Java":
+    "Fixtora — Java-da Turnir Meneceri",
+  "Tournament manager in plain Java: round-robin fixtures by the circle method, live standings, a head-to-head grid and a top-4 knockout decided by penalties. The JDK's built-in HTTP server feeds a React web app, with no frameworks or external libraries in Java.":
+    "Sırf Java ilə yazılmış turnir meneceri: dairə metodu ilə round-robin oyun cədvəli, canlı turnir cədvəli, qarşılıqlı oyunlar cədvəli və penaltilərlə həll olunan top-4 pley-off. JDK-nın daxili HTTP serveri React veb tətbiqinə məlumat verir; Java tərəfində heç bir framework və ya xarici kitabxana yoxdur.",
   "AI CV Screening — Explainable Match Scoring":
     "AI CV Screening — İzahlı uyğunluq balı",
   "Compares a CV with a job description and returns a 0–100 match score with every point explained. Personal details are removed before any model call, the LLM only extracts structured data, and plain Python computes the score. Passes 33 of 34 labeled evaluation cases.":

@@ -418,4 +418,64 @@ export const azProjectContent: Record<string, string> = {
     "Əvvəlki şəkil",
   "Next screenshot":
     "Növbəti şəkil",
+  "A tournament manager in plain Java: fixtures, live standings and a knockout, with a web app on top.":
+    "Sırf Java ilə turnir meneceri: oyun cədvəli, canlı turnir cədvəli və pley-off, üstündə veb tətbiq.",
+  "Small leagues between friends, schools or clubs are often run on paper or in a spreadsheet. Working out who plays whom, adding up points and breaking ties by hand is slow and easy to get wrong, and a wrong table starts arguments.":
+    "Dostlar, məktəblər və ya klublar arasında kiçik liqalar çox vaxt kağızda və ya cədvəldə aparılır. Kimin kimlə oynayacağını tapmaq, xalları toplamaq və bərabərliyi əl ilə həll etmək yavaşdır və səhvə açıqdır, səhv cədvəl isə mübahisə yaradır.",
+  "Organizers of school, office or friends' football and FIFA leagues":
+    "Məktəb, ofis və ya dostlar arasında futbol və FIFA liqası təşkil edənlər",
+  "Clubs running a small round-robin league with a playoff":
+    "Pley-offlu kiçik round-robin liqası keçirən klublar",
+  "Java learners who want to see core OOP in a complete, working project":
+    "Əsas OOP-ni tam, işləyən layihədə görmək istəyən Java öyrənənlər",
+  "Fixtora was my Java course project, so the core uses only core Java: classes, inheritance, interfaces, ArrayList, LinkedList, arrays and custom exceptions, with no frameworks or external libraries. One Tournament class makes every change, and both a console menu and a web app talk to it. The web layer uses the HTTP server built into the JDK and a React front end.":
+    "Fixtora mənim Java dərsi layihəmdir, ona görə əsas hissə yalnız core Java-dan istifadə edir: class-lar, inheritance, interface-lər, ArrayList, LinkedList, massivlər və öz exception-larım; heç bir framework və ya xarici kitabxana yoxdur. Bütün dəyişiklikləri tək Tournament class-ı edir, həm konsol menyusu, həm də veb tətbiq onunla danışır. Veb hissə JDK-ya daxil olan HTTP serverdən və React frontdan istifadə edir.",
+  "Add teams":
+    "Komandaları əlavə etmək",
+  "Teams are added by name; a duplicate name is rejected with a custom exception.":
+    "Komandalar adla əlavə olunur; təkrar ad öz exception-ımla rədd edilir.",
+  "Build the fixtures":
+    "Oyun cədvəlini qurmaq",
+  "The circle method pairs every team with every other team once and gives a BYE when the count is odd.":
+    "Dairə metodu hər komandanı digər hər komanda ilə bir dəfə qarşılaşdırır, komanda sayı tək olanda BYE verir.",
+  "Play from a queue":
+    "Növbədən oynamaq",
+  "Upcoming matches wait in a LinkedList used as a queue; each result is checked before it is saved.":
+    "Növbəti oyunlar növbə kimi işlədilən LinkedList-də gözləyir; hər nəticə saxlanmazdan əvvəl yoxlanılır.",
+  "Standings and head-to-head":
+    "Turnir cədvəli və qarşılıqlı oyunlar",
+  "A hand-written bubble sort orders the table by points, goal difference and goals scored; a 2D array keeps every head-to-head score.":
+    "Əl ilə yazılmış bubble sort cədvəli xala, qol fərqinə və vurulan qollara görə sıralayır; 2D massiv bütün qarşılıqlı oyunların hesabını saxlayır.",
+  "Knockout":
+    "Pley-off",
+  "The top 4 play two semi-finals and a final; penalties decide a level match.":
+    "İlk 4 komanda iki yarımfinal və final oynayır; heç-heçəni penaltilər həll edir.",
+  "Web app":
+    "Veb tətbiq",
+  "The JDK's HTTP server sends the state as JSON to a React app with animated standings, a heatmap and a bracket.":
+    "JDK-nın HTTP serveri vəziyyəti JSON kimi animasiyalı turnir cədvəli, heatmap və bracket olan React tətbiqinə göndərir.",
+  "Round-robin fixtures by the circle method, with a BYE when the team count is odd":
+    "Dairə metodu ilə round-robin oyun cədvəli, komanda sayı tək olanda BYE",
+  "Standings by points, then goal difference, then goals scored, sorted with a hand-written bubble sort":
+    "Xal, sonra qol fərqi, sonra vurulan qollara görə turnir cədvəli, əl ilə yazılmış bubble sort ilə sıralanır",
+  "Head-to-head grid stored in a 2D array and shown as a heatmap":
+    "2D massivdə saxlanan və heatmap kimi göstərilən qarşılıqlı oyunlar cədvəli",
+  "Top-4 knockout where penalties decide a level match":
+    "Heç-heçəni penaltilərin həll etdiyi top-4 pley-off",
+  "Football (3-1-0) or basketball (2-0, no draws) rules through one ScoringRule interface":
+    "Tək ScoringRule interface-i ilə futbol (3-1-0) və ya basketbol (2-0, heç-heçəsiz) qaydaları",
+  "Wrong input never crashes it: custom checked exceptions become clear messages in the console and the web app":
+    "Səhv daxiletmə proqramı çökdürmür: öz checked exception-larım konsolda və veb tətbiqdə aydın mesaja çevrilir",
+  "Java classes":
+    "Java class-ı",
+  "external Java libraries":
+    "xarici Java kitabxanası",
+  "ways to play: console and web":
+    "istifadə yolu: konsol və veb",
+  "Only the Tournament class changes the state; the console and the web server just ask it, so both always agree.":
+    "Vəziyyəti yalnız Tournament class-ı dəyişir; konsol və veb server sadəcə ondan soruşur, ona görə ikisi həmişə eyni şeyi göstərir.",
+  "Fixture generation and sorting are written by hand instead of library calls, so every step can be explained.":
+    "Oyun cədvəlinin qurulması və sıralama kitabxana funksiyaları ilə yox, əl ilə yazılıb, ona görə hər addımı izah etmək olur.",
+  "The React build is committed, so running the project needs only Java, not Node.js.":
+    "React build-i commit olunub, ona görə layihəni işə salmaq üçün Node.js yox, yalnız Java lazımdır.",
 };
