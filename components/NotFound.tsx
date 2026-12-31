@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
@@ -9,9 +9,14 @@ import { portfolio } from "@/data/portfolio";
 
 const TYPE_MS = 38;
 
+const noSubscription = () => () => {};
+
 export function NotFound() {
   const { t } = useI18n();
-  const pathname = usePathname() || "/";
+  // The page is prerendered without the requested URL, so the path is only safe to show after hydration
+  const hydrated = useSyncExternalStore(noSubscription, () => true, () => false);
+  const requested = usePathname();
+  const pathname = (hydrated && requested) || "/";
   // Keep the echoed path short and printable
   const path = pathname.replace(/[^\w\-./~%]/g, "").slice(0, 48) || "/";
   const command = `cd ${path}`;
