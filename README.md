@@ -1,110 +1,120 @@
 # Khayal Ismayilzada — AI Engineer Portfolio
 
-A production-ready, single-page developer portfolio built with Next.js 14 (App Router),
-TypeScript, and Tailwind CSS. The interface follows a strict Linear / Vercel-inspired
-minimalist engineering aesthetic: monochrome dark + light palettes, hairline borders,
-precise grid alignment, and restrained micro-interactions — no neon glows, no ambient
-decor, no template clichés.
+Source code of [khayaliszade.com](https://www.khayaliszade.com), my personal portfolio:
+projects with their architecture, education, certificates, a CV and a contact form,
+in English and Azerbaijani.
 
-## Key Features
+The site is fully static and has no backend. All content lives in a few data files, so
+updating it rarely means touching a component.
 
-- **Multi-language Support** — English by default with a one-click **EN | AZ**
-  (Azerbaijani) switcher in the navbar. All visible copy renders through a lightweight
-  dictionary in `lib/i18n.ts`; unmapped strings gracefully fall back to English.
-- **Theme Switcher** — refined dark mode built on a slate/zinc palette (`#0c0d10`
-  background, `#16171d` cards, `#27272a` borders) and a crisp light mode (`#fafafa`
-  background, `#09090b` text, `#e4e4e7` borders). Theming is token-driven via CSS
-  custom properties, persisted to `localStorage`, with a pre-hydration script to
-  prevent flash-of-wrong-theme (FOUC).
-- **Education & Credentials** — a dedicated education section with degree titles,
-  duration tags, and a verified **View Diploma** link that opens `/diploma.pdf` in a
-  new tab.
-- **Filterable Showcase** — a project grid with category filtering across
-  *AI & Agentic Systems*, *AI Tools & Applications*, and *Machine Learning & Analytics*,
-  alongside an "All" view. Cards expose exact tech-stack pills and sharp GitHub /
-  Live Demo links.
-- **Fully Responsive** — sticky navbar with a subtle `backdrop-blur` glass effect,
-  mobile menu, and adaptive grids across all breakpoints.
+## What's on the site
 
-## Tech Stack
+- **Project cards** with two tabs, an architecture diagram and screenshots, plus a
+  category filter. Diagrams are drawn as SVG from data and open full screen.
+- **A page for every project** at `/projects/<slug>`: the problem, the idea, an animated
+  step-by-step walkthrough of the architecture, key numbers, design decisions and the
+  command to run it locally.
+- **Education and certificates**, newest certificates first, with links to the documents
+  and to the issuer's verification page.
+- **Contact form** sent through [Web3Forms](https://web3forms.com), with a honeypot field,
+  length limits and a cooldown between messages.
+- **English and Azerbaijani**, switched from the navbar. A string without a translation
+  falls back to English.
+- **Light and dark themes** in a warm paper palette. The first visit follows the system
+  setting, and the choice is remembered after that.
+- **A terminal-style 404 page** that lists every page that does exist.
+- **Reduced motion** is respected by the walkthrough, the logo and the 404 page.
 
-- [Next.js 14](https://nextjs.org) — App Router, fully static rendering
-- [TypeScript](https://www.typescriptlang.org) — strict typing throughout
-- [Tailwind CSS](https://tailwindcss.com) — utility-first styling, design-token driven
-- [Lucide React](https://lucide.dev) — iconography (custom SVG brand icons for GitHub/LinkedIn)
-- Theme & language state — lightweight custom providers (`ThemeProvider`,
-  `LanguageProvider`) backed by CSS variables and `localStorage`
+## Tech stack
 
-## Getting Started
+- [Next.js 16](https://nextjs.org) (App Router, static pages) and React 19
+- [TypeScript](https://www.typescriptlang.org)
+- [Tailwind CSS 3](https://tailwindcss.com), with colors defined as CSS variables
+- [Lucide](https://lucide.dev) icons; Bricolage Grotesque and Geist, both self-hosted
+- Hosted on [Vercel](https://vercel.com), with Vercel Analytics
+
+## Getting started
+
+Requires Node.js 20.9 or newer.
 
 ```bash
 npm install
+cp .env.example .env.local
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser.
+Then open [http://localhost:3000](http://localhost:3000).
 
-## Scripts
+`NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in `.env.local` is only needed for the contact form.
+Everything else works without it.
 
-| Command          | Description                    |
-| ---------------- | ------------------------------ |
-| `npm run dev`    | Start the development server   |
-| `npm run build`  | Create a production build      |
-| `npm run start`  | Serve the production build     |
-| `npm run lint`   | Lint and check code quality    |
+| Command         | Description                          |
+| --------------- | ------------------------------------ |
+| `npm run dev`   | Start the development server         |
+| `npm run build` | Type check and build for production  |
+| `npm run start` | Serve the production build           |
+| `npm run lint`  | Run ESLint                           |
 
-## Project Structure
+## Project structure
 
 ```
 ├── app/
-│   ├── globals.css        # Design tokens (CSS vars), theming, scrollbar, focus ring
-│   ├── layout.tsx         # Fonts, metadata, providers, FOUC guard script
-│   └── page.tsx           # Composes all sections in order
-├── components/
-│   ├── Navbar.tsx         # Fixed glass navbar + theme/lang toggles + socials
-│   ├── Hero.tsx           # Status dot, name/title, tagline, CTAs
-│   ├── About.tsx          # Editorial split + mono quick-facts table
-│   ├── Education.tsx      # Education cards with "View Diploma" links
-│   ├── Projects.tsx       # Filterable project grid (client-side)
-│   ├── ProjectCard.tsx    # Project cards with tech pills + GitHub/Demo links
-│   ├── Capabilities.tsx   # AI competencies grid
-│   ├── Contact.tsx        # Single-click mail action + socials
-│   ├── Footer.tsx         # Hairline footer with back-to-top
-│   ├── ThemeProvider.tsx / ThemeToggle.tsx     # Dark/light switching
-│   ├── LanguageProvider.tsx / LanguageToggle.tsx # EN | AZ switching
-│   └── icons/             # Brand icons (GitHub, LinkedIn)
+│   ├── page.tsx               # Home page, all sections in order
+│   ├── projects/[slug]/       # Project pages
+│   ├── not-found.tsx          # 404 page
+│   ├── opengraph-image.tsx    # Social preview image
+│   ├── sitemap.ts, robots.ts
+│   ├── layout.tsx             # Fonts, metadata, theme and language providers
+│   └── globals.css            # Color variables for both themes
+├── components/                # Sections, project cards, diagrams, walkthrough, toggles
 ├── data/
-│   └── portfolio.ts       # ← All editable content lives here
+│   ├── portfolio.ts           # Site content: profile, projects, education, certificates
+│   └── projectDetails.ts      # Text of the project pages
 ├── lib/
-│   └── i18n.ts            # Azerbaijani dictionary + translate helper
-├── public/
-│   └── diploma.pdf        # Verified diploma asset (education credentialUrl)
-└── tailwind.config.ts     # Palette, font stacks, animations
+│   ├── i18n.ts                # Azerbaijani strings and the translate helper
+│   └── i18n-projects.ts       # Azerbaijani strings for project pages and the 404 page
+├── cv/                        # HTML source of the CV
+├── public/                    # CV, diploma, certificates, screenshots, fonts
+└── next.config.mjs            # Security headers and redirects
 ```
 
-## Data Configuration
+## Editing content
 
-Every piece of user-facing content is centralized in **`data/portfolio.ts`** — no
-component edits required to customize the site.
+English text in the data files is the source of truth. Translations are keyed by the exact
+English string, so when a sentence changes, its key in `lib/` has to change with it.
 
-- **Identity & contact** — name, title, tagline, email, location
-- **Socials** — GitHub and LinkedIn URLs
-- **Navigation** — navbar labels and anchor links
-- **Hero** — status message and call-to-action buttons
-- **About** — narrative paragraphs
-- **Education** — institutions, degrees, duration tags, optional `credentialUrl`
-- **Projects** — title, description, tech stack, GitHub/demo links, category
-- **Capabilities** — AI competencies with descriptions and tech tags
-- **Skills** — grouped categories and individual skills
+**Add a project**
 
-### Translating Content
+1. Add an entry with a unique `slug` to `projects` in `data/portfolio.ts`.
+2. Add an entry under the same `slug` to `data/projectDetails.ts`.
+3. Put screenshots in `public/projects/` (1600x1000 JPG works best).
+4. Add the Azerbaijani strings to `lib/i18n-projects.ts`.
 
-English is the source of truth in `data/portfolio.ts`. Azerbaijani translations live
-in the `azContent` dictionary inside `lib/i18n.ts`, keyed by the exact English string.
-Add a new key to translate a string; anything unmapped renders in English automatically.
+The project page and its sitemap entry are created from the `slug`. When renaming a
+project, add a redirect from the old address in `next.config.mjs`.
 
-## Deploy
+**Add a certificate**
 
-The site is fully static and can be deployed to any host. The cleanest path is Vercel:
+Put the PDF or image in `public/certificates/` and add an entry to `certifications` in
+`data/portfolio.ts`. The site sorts them by date.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
+**Update the CV**
+
+Edit `cv/cv.html` and print it to `public/cv.pdf`. The steps are in
+[`cv/README.md`](cv/README.md).
+
+## Security headers
+
+`next.config.mjs` sets a Content Security Policy and the other security headers for every
+page. Only this origin and the Web3Forms endpoint are allowed, so a new third-party service
+has to be added to the policy before the browser will load it.
+
+## Deployment
+
+The site runs on Vercel. For a deployment of your own:
+
+1. Set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in the project's environment variables.
+2. Change `identity.siteUrl` in `data/portfolio.ts`. Metadata, `robots.txt` and the sitemap
+   use it.
+3. Change `Access-Control-Allow-Origin` in `next.config.mjs` to the same address, and the
+   domain drawn on the social preview in `app/opengraph-image.tsx`.
