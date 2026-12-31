@@ -33,7 +33,7 @@ const securityHeaders = [
   {
     key: "Permissions-Policy",
     value:
-      "camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), browsing-topics=()",
+      "camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=()",
   },
   { key: "Cross-Origin-Opener-Policy", value: "same-origin" },
   // Only this site may read its responses from scripts or embed its files
