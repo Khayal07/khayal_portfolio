@@ -50,8 +50,11 @@ const nextConfig = {
     qualities: [75, 90],
   },
   async redirects() {
-    // The project was renamed from Voyagent; keep old links working
-    return [{ source: "/projects/voyagent", destination: "/projects/parleyway", permanent: true }];
+    // Renamed projects: keep old links working
+    return [
+      { source: "/projects/voyagent", destination: "/projects/parleyway", permanent: true },
+      { source: "/projects/memorylens", destination: "/projects/misremember", permanent: true },
+    ];
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

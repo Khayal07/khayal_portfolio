@@ -15,8 +15,8 @@ export const azContent: Record<string, string> = {
 
   "I'm a Computer Engineering student at ASOIU and a graduate of the Div Academy AI Engineering program. I build AI systems end to end: retrieval pipelines, multi-agent backends, and the APIs and interfaces around them.":
     "ADNSU-da Kompüter Mühəndisliyi tələbəsiyəm və Div Academy-nin AI Engineering proqramını bitirmişəm. AI sistemlərini başdan sona qururam: retrieval pipeline-lar, çox-agentli backend-lər, onların ətrafındakı API və interfeyslər.",
-  "Recent work includes Parleyway, where four agents plan a trip together and stream their progress over SSE; Study Cost Planner, a multi-agent cost estimator grounded in cited sources; and MemoryLens, a semantic search engine that finds media from vague descriptions. My default stack is Python, FastAPI, PostgreSQL with pgvector, and Docker.":
-    "Son işlərimdən: Parleyway — dörd agentin birlikdə səyahət planladığı və gedişatı SSE ilə canlı ötürdüyü sistem; Study Cost Planner — istinad edilmiş mənbələrə əsaslanan çox-agentli xərc hesablayıcısı; MemoryLens — qeyri-dəqiq təsvirlərdən film, kitab və oyun tapan semantik axtarış mühərriki. Əsas stack-im Python, FastAPI, PostgreSQL + pgvector və Docker-dir.",
+  "Recent work includes Parleyway, where four agents plan a trip together and stream their progress over SSE; Study Cost Planner, a multi-agent cost estimator grounded in cited sources; and Misremember, a semantic search engine that finds media from vague descriptions. My default stack is Python, FastAPI, PostgreSQL with pgvector, and Docker.":
+    "Son işlərimdən: Parleyway — dörd agentin birlikdə səyahət planladığı və gedişatı SSE ilə canlı ötürdüyü sistem; Study Cost Planner — istinad edilmiş mənbələrə əsaslanan çox-agentli xərc hesablayıcısı; Misremember — qeyri-dəqiq təsvirlərdən film, kitab və oyun tapan semantik axtarış mühərriki. Əsas stack-im Python, FastAPI, PostgreSQL + pgvector və Docker-dir.",
   "Right now I'm strengthening the math behind machine learning at AI Academy and I'm open to AI engineering roles and projects.":
     "Hazırda AI Academy-də maşın öyrənməsinin riyazi əsaslarını gücləndirirəm və AI mühəndisliyi üzrə vakansiya və layihələrə açığam.",
   about: "Haqqımda",
@@ -93,10 +93,10 @@ export const azContent: Record<string, string> = {
   "Swipe sideways to see the whole diagram": "Sxemin hamısını görmək üçün yana sürüşdür",
   screenshots: "şəkillər",
 
-  "MemoryLens — AI Semantic Search Engine":
-    "MemoryLens — AI Semantik Axtarış Mühərriki",
-  "Finds movies, series, songs, books, games and actors from half-remembered fragments. Hybrid retrieval, cross-encoder reranking and LLM reasoning lift top-1 accuracy from 54% to 92% on a 48-query benchmark.":
-    "Yarımçıq xatırlanan fraqmentlərdən film, serial, mahnı, kitab, oyun və aktyorları tapır. Hibrid axtarış, cross-encoder reranking və LLM reasoning 48 sorğuluq benchmark-da top-1 dəqiqliyi 54%-dən 92%-ə qaldırır.",
+  "Misremember — AI Semantic Search Engine":
+    "Misremember — AI Semantik Axtarış Mühərriki",
+  "Finds a movie, series, song, book, game or actor from a half-remembered description, and shows the evidence for each match: your words next to the catalog sentences they fit. The interface is new, in English and Azerbaijani with a dark and a light theme, and the search models run as ONNX on Vercel. The right title came first for 59 of 60 held-out queries.":
+    "Yarımçıq xatırlanan təsvirdən film, serial, mahnı, kitab, oyun və ya aktyoru tapır və hər uyğunluğun sübutunu göstərir: sənin sözlərin və onlara uyğun gələn kataloq cümlələri. İnterfeys yenidir, ingiliscə və azərbaycancadır, tünd və açıq teması var; axtarış modelləri Vercel-də ONNX kimi işləyir. Ayrıca saxlanmış 60 sorğudan 59-da düzgün ad birinci çıxıb.",
   "Parleyway — AI Multi-Agent Travel Planner":
     "Parleyway — AI Multi-Agent Səyahət Planlayıcısı",
   "Four agents plan a trip together: Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner builds the timed route. The negotiation streams live over SSE onto an interactive map.":

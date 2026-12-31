@@ -58,64 +58,64 @@ export const azProjectContent: Record<string, string> = {
     "Qiymətləndirmə etiketləri heç bir model nəticəsi olmadan əvvəl yazılıb və heç bir hal keçsin deyə etiket dəyişdirilməyib.",
   "Skill matching uses whole tokens, so Java never matches JavaScript and Go never matches MongoDB.":
     "Bacarıqlar tam sözlərlə müqayisə olunur, ona görə Java heç vaxt JavaScript-ə, Go isə MongoDB-yə uyğun sayılmır.",
-  "Find a movie, book, song or game from a half-remembered fragment.":
-    "Yarımçıq xatırladığın fraqmentdən film, kitab, mahnı və ya oyunu tap.",
-  "Everyone has had a title on the tip of their tongue. Normal search needs keywords you no longer remember, and chatbots often invent titles that don't exist.":
-    "Hamının dilinin ucunda qalan bir ad olub. Adi axtarış artıq yadında olmayan açar sözlər tələb edir, çatbotlar isə tez-tez mövcud olmayan adlar uydurur.",
-  "You pick a category and describe what you remember in plain language. MemoryLens searches a real catalog with hybrid retrieval, reranks the candidates and lets an LLM reason over the shortlist. Each match comes with a confidence score and an explanation. When the catalog has no confident match, it names the real title from model knowledge and labels it as such.":
-    "Kateqoriya seçirsən və xatırladığını adi dillə təsvir edirsən. MemoryLens real kataloqda hibrid axtarış aparır, namizədləri yenidən sıralayır və qısa siyahı üzərində LLM-ə düşünməyə imkan verir. Hər uyğunluq inam balı və izahla gəlir. Kataloqda inamlı uyğunluq olmayanda real adı modelin biliyindən deyir və bunu ayrıca qeyd edir.",
+  "Misremember it. We'll still find it.":
+    "Səhv xatırlasan da, taparıq.",
+  "You remember a scene but not the title. Keyword search needs the exact words you forgot, and a chatbot sounds just as sure when it is wrong and can't show where its answer comes from.":
+    "Səhnəni xatırlayırsan, adı yox. Açar söz axtarışı məhz unutduğun sözləri tələb edir, çatbot isə səhv edəndə də eyni inamla danışır və cavabın haradan gəldiyini göstərə bilmir.",
+  "You pick a category and describe what you remember, in English or Azerbaijani. Misremember searches a real catalog first and uses the language model to judge what was found. Under each result you see your own words next to the catalog sentences that match them, with the shared words marked. If the title isn't in the catalog, the page says so.":
+    "Kateqoriya seçirsən və xatırladığını ingiliscə və ya azərbaycanca təsvir edirsən. Misremember əvvəlcə real kataloqda axtarır, dil modelindən isə tapılanları qiymətləndirmək üçün istifadə edir. Hər nəticənin altında öz sözlərini onlara uyğun gələn kataloq cümlələrinin yanında görürsən, ortaq sözlər işarələnir. Ad kataloqda yoxdursa, səhifə bunu açıq deyir.",
   "People trying to recall a film, series, book, song, game or actor":
     "Film, serial, kitab, mahnı, oyun və ya aktyoru xatırlamağa çalışan insanlar",
   "Readers and gamers who remember a scene or a feeling, not a name":
     "Adı yox, bir səhnəni və ya hissi xatırlayan oxucular və oyunçular",
-  "Anyone tired of chatbots confidently inventing titles":
-    "Çatbotların inamla uydurduğu adlardan bezənlər",
-  "Understand the query":
-    "Sorğunu anlamaq",
-  "The query is validated, cleaned and read inside the chosen category, which works as a hard filter.":
-    "Sorğu yoxlanılır, təmizlənir və seçilmiş kateqoriya daxilində oxunur; kateqoriya sərt filtr kimi işləyir.",
-  "Hybrid retrieval":
+  "Anyone who wants to see why an answer fits before trusting it":
+    "Cavaba inanmazdan əvvəl onun niyə uyğun olduğunu görmək istəyənlər",
+  "Read the memory":
+    "Xatirəni oxumaq",
+  "A memory that isn't in English is translated first, because the local models only know English.":
+    "İngiliscə olmayan xatirə əvvəlcə tərcümə olunur, çünki lokal modellər yalnız ingiliscə bilir.",
+  "Hybrid search":
     "Hibrid axtarış",
-  "Vector search in pgvector and keyword search run together and are fused with weighted RRF.":
-    "pgvector-da vektor axtarışı və açar söz axtarışı birlikdə işləyir və çəkili RRF ilə birləşdirilir.",
-  "Rerank":
-    "Yenidən sıralama",
-  "A local cross-encoder reorders the candidates.":
-    "Lokal cross-encoder namizədləri yenidən sıralayır.",
-  "LLM reasoning":
-    "LLM reasoning",
-  "The model reorders the shortlist and explains why each title fits.":
-    "Model qısa siyahını yenidən sıralayır və hər adın niyə uyğun olduğunu izah edir.",
-  "Confidence and fallback":
-    "İnam və ehtiyat cavab",
-  "Each result gets a confidence score; weak matches trigger a labeled world-knowledge answer.":
-    "Hər nəticə inam balı alır; zəif uyğunluqda ayrıca qeyd olunan, ümumi biliyə əsaslanan cavab verilir.",
+  "Search by meaning in pgvector and search by words in Postgres run inside the chosen category and are merged with weighted RRF.":
+    "pgvector-da mənaya görə və Postgres-də sözlərə görə axtarış seçilmiş kateqoriyada işləyir və çəkili RRF ilə birləşdirilir.",
+  "Read closely":
+    "Diqqətlə oxumaq",
+  "A cross-encoder reads the memory next to each of the best 30 candidates and keeps 12.":
+    "Cross-encoder xatirəni ən yaxşı 30 namizədin hər biri ilə yanaşı oxuyur və 12-sini saxlayır.",
+  "Ask the model":
+    "Modeldən soruşmaq",
+  "The LLM rates the 12, names a title from its own knowledge and prepares one question that would separate the candidates.":
+    "LLM bu 12 namizədi qiymətləndirir, öz biliyindən bir ad deyir və namizədləri ayıracaq bir sual hazırlayır.",
+  "Show the evidence":
+    "Sübutu göstərmək",
+  "Each part of the memory is matched with the closest catalog sentence, and the words both share are marked.":
+    "Xatirənin hər hissəsi ən yaxın kataloq cümləsi ilə tutuşdurulur, ortaq sözlər işarələnir.",
   "Six categories: movies, TV series, songs, books, games and actors":
     "Altı kateqoriya: filmlər, seriallar, mahnılar, kitablar, oyunlar və aktyorlar",
-  "Grounded in a real catalog, so titles are never made up":
-    "Real kataloqa əsaslanır, adlar heç vaxt uydurulmur",
-  "A soft \"switch category?\" hint when a query clearly belongs elsewhere":
-    "Sorğu açıq-aydın başqa kateqoriyaya aid olanda yumşaq \"kateqoriyanı dəyiş?\" təklifi",
-  "Accounts with search history, per-user rate limits and a daily quota":
-    "Axtarış tarixçəsi olan hesablar, istifadəçi üzrə limitlər və gündəlik kvota",
-  "Local embeddings and reranking; the LLM costs about $0.0003 per search":
-    "Lokal embedding və reranking; LLM bir axtarış üçün təxminən $0.0003-a başa gəlir",
-  "Production setup with nginx, Redis caching, security headers and CI":
-    "nginx, Redis keşi, təhlükəsizlik başlıqları və CI ilə istehsalat quruluşu",
-  "top-1 accuracy, full pipeline":
-    "top-1 dəqiqlik, tam pipeline",
-  "top-1, retrieval only":
-    "top-1, yalnız axtarış",
-  "benchmark queries":
-    "benchmark sorğusu",
-  "categories":
-    "kateqoriya",
-  "Every stage was measured on a fixed 48-query benchmark instead of guessing which part helps.":
-    "Hansı hissənin kömək etdiyini təxmin etmək əvəzinə hər mərhələ sabit 48 sorğuluq benchmark-da ölçülüb.",
-  "Retrieval mostly improves depth (recall@5); the LLM layer is what moves the top-1 answer.":
-    "Axtarış əsasən dərinliyi yaxşılaşdırır (recall@5); birinci cavabı dəyişən LLM qatıdır.",
-  "Embeddings and reranking run locally, so only the final reasoning step costs money.":
-    "Embedding və reranking lokal işləyir, ona görə yalnız son reasoning addımı pula başa gəlir.",
+  "Evidence under each match: your words next to the matching catalog sentences":
+    "Hər uyğunluğun altında sübut: sənin sözlərin və onlara uyğun kataloq cümlələri",
+  "New interface in English and Azerbaijani, with a dark and a light theme and glass menus":
+    "İngilis və Azərbaycan dillərində yeni interfeys, tünd və açıq tema, şüşə effektli menyular",
+  "Voice input, search history, collections and links to share a result":
+    "Səslə daxiletmə, axtarış tarixçəsi, kolleksiyalar və nəticəni paylaşmaq üçün linklər",
+  "Embedding and reranking models run with ONNX Runtime on the CPU; the LLM costs about $0.0005 per search":
+    "Embedding və reranking modelləri CPU-da ONNX Runtime ilə işləyir; LLM bir axtarış üçün təxminən $0.0005-a başa gəlir",
+  "Hosted on Vercel with Neon and Upstash, with limits per user and per day":
+    "Vercel, Neon və Upstash üzərində yerləşir, istifadəçi üzrə və gündəlik limitlərlə",
+  "right catalog entry first on 60 held-out queries, version 1 to 2":
+    "ayrıca saxlanmış 60 sorğuda düzgün kataloq yazısı birincidir, versiya 1-dən 2-yə",
+  "median local search on one CPU, PyTorch to ONNX Runtime":
+    "bir CPU-da lokal axtarışın medianı, PyTorch-dan ONNX Runtime-a",
+  "of memory is enough, instead of more than 1 GB":
+    "yaddaş bəs edir, əvvəl 1 GB-dan çox idi",
+  "titles in the catalog":
+    "kataloqdakı ad",
+  "The reason under a result is a quote from the catalog, so it can be checked. Text written by the model is added only when the quote isn't enough.":
+    "Nəticənin altındakı səbəb kataloqdan sitatdır, ona görə yoxlamaq olur. Modelin yazdığı mətn yalnız sitat kifayət etməyəndə əlavə olunur.",
+  "ONNX Runtime replaced PyTorch with the same weights and the same results. The API and its models take 355 of the 500 MB that Vercel allows.":
+    "ONNX Runtime eyni çəkilər və eyni nəticələrlə PyTorch-u əvəz edib. API modelləri ilə birlikdə Vercel-in icazə verdiyi 500 MB-ın 355-ni tutur.",
+  "Changes were chosen on separate query sets; the 60 held-out queries were only used to check. With the same language model the right catalog entry came first in 93.3% instead of 70.0%; the new default model brings it to 98.3%.":
+    "Dəyişikliklər ayrı sorğu dəstlərində seçilib; saxlanmış 60 sorğudan yalnız yoxlama üçün istifadə olunub. Eyni dil modeli ilə düzgün kataloq yazısı 70.0% əvəzinə 93.3% halda birinci çıxıb; yeni standart model bunu 98.3%-ə çatdırır.",
   "Four AI agents negotiate your trip, and you watch them do it.":
     "Dörd AI agenti səyahətini müzakirə edir, sən də buna canlı baxırsan.",
   "Planning a trip means balancing interests, a budget and a realistic daily schedule at once. Single-prompt AI planners often ignore the budget or pack a day with places that are too far apart.":
