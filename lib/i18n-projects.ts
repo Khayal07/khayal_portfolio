@@ -120,8 +120,8 @@ export const azProjectContent: Record<string, string> = {
     "Dörd AI agenti səyahətini müzakirə edir, sən də buna canlı baxırsan.",
   "Planning a trip means balancing interests, a budget and a realistic daily schedule at once. Single-prompt AI planners often ignore the budget or pack a day with places that are too far apart.":
     "Səyahət planlamaq maraqları, büdcəni və real gündəlik cədvəli eyni anda tarazlaşdırmaq deməkdir. Tək promptla işləyən AI planlayıcıları tez-tez büdcəni nəzərə almır və ya bir günə bir-birindən çox uzaq yerlər yığır.",
-  "Give each concern its own agent. Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner turns the approved plan into a timed route. The whole negotiation streams live to the user, and the result is drawn on an interactive map.":
-    "Hər məsələyə ayrıca agent vermək. Interest yerlər təklif edir, Budget və Logistics plan büdcəni və ya cədvəli pozanda etiraz edir, Planner isə təsdiqlənmiş planı vaxtı bölünmüş marşruta çevirir. Bütün müzakirə istifadəçiyə canlı ötürülür, nəticə interaktiv xəritədə çəkilir.",
+  "Give each concern its own agent. Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner turns the approved plan into a timed route. The whole negotiation streams live to the user, and the result is drawn on a 3D map of the city.":
+    "Hər məsələyə ayrıca agent vermək. Interest yerlər təklif edir, Budget və Logistics plan büdcəni və ya cədvəli pozanda etiraz edir, Planner isə təsdiqlənmiş planı vaxtı bölünmüş marşruta çevirir. Bütün müzakirə istifadəçiyə canlı ötürülür, nəticə şəhərin 3D xəritəsində çəkilir.",
   "Travelers planning a short city trip on a fixed budget":
     "Sabit büdcə ilə qısa şəhər səyahəti planlayanlar",
   "Groups that need a plan that fits everyone's interests and wallets":
@@ -146,24 +146,24 @@ export const azProjectContent: Record<string, string> = {
     "Etiraz olanda Interest alternativlər təklif edir, ən çoxu iki raund.",
   "Planner builds the route":
     "Planner marşrutu qurur",
-  "The approved plan becomes a timed daily schedule, streamed over SSE and shown on the map.":
-    "Təsdiqlənmiş plan vaxtı bölünmüş gündəlik cədvələ çevrilir, SSE ilə ötürülür və xəritədə göstərilir.",
+  "The approved plan becomes a timed daily schedule, streamed over SSE and shown on the 3D map.":
+    "Təsdiqlənmiş plan vaxtı bölünmüş gündəlik cədvələ çevrilir, SSE ilə ötürülür və 3D xəritədə göstərilir.",
   "Live agent chat with proposals, objections and approvals as they happen":
     "Təkliflər, etirazlar və təsdiqlər baş verdiyi anda görünən canlı agent çatı",
-  "Each day's route on the map in its own colour, with a route animation":
-    "Xəritədə hər günün marşrutu öz rəngində, marşrut animasiyası ilə",
+  "3D city map with the route on it, lit by the real sun of that place and hour":
+    "Üzərində marşrut olan 3D şəhər xəritəsi; işığı həmin yerin və saatın real günəşindəndir",
   "Budget simulator with an A/B comparison of the current and a cheaper plan":
     "Cari və daha ucuz planın A/B müqayisəsi olan büdcə simulyatoru",
   "Drag-and-drop itinerary editing with automatic re-timing":
     "Vaxtları avtomatik yenidən hesablayan drag-and-drop marşrut redaktəsi",
-  "Read-only share links":
-    "Yalnız baxış üçün paylaşma linkləri",
-  "EN / AZ interface; agents reply in the selected language":
-    "EN / AZ interfeys; agentlər seçilmiş dildə cavab verir",
-  "Click a stop in the itinerary and the map flies to it":
-    "Marşrutda bir yerə kliklə, xəritə ora uçur",
-  "Landing page with an animated sample negotiation that plays when it scrolls into view":
-    "Ekrana gələndə oynayan animasiyalı nümunə danışıqlı landing səhifəsi",
+  "Read-only share links that the owner can turn off":
+    "Yalnız baxış üçün paylaşma linkləri; sahibi istəyəndə söndürür",
+  "EN / AZ interface; agents reply in the language the trip was started in":
+    "EN / AZ interfeys; agentlər səyahətin başladığı dildə cavab verir",
+  "Glass panels over the map; drag the bar of the day and the clock, the camera and the daylight move with it":
+    "Xəritənin üstündə şüşə panellər; gün zolağını sürüşdürəndə saat, kamera və gün işığı da dəyişir",
+  "A real Istanbul run on the start page that anyone can replay without an account":
+    "Başlanğıc səhifəsində hər kəsin hesabsız təkrar izləyə bildiyi real İstanbul nümunəsi",
   "agents":
     "agent",
   "negotiation rounds max":
@@ -174,14 +174,24 @@ export const azProjectContent: Record<string, string> = {
     "Docker servisi",
   "Cost and distance checks run in code; the LLM only writes proposals and short messages, which keeps token cost low.":
     "Xərc və məsafə yoxlamaları kodda aparılır; LLM yalnız təkliflər və qısa mesajlar yazır, bu da token xərcini aşağı saxlayır.",
-  "If OpenAI fails, the system switches to OpenRouter and says so openly in the agent chat.":
-    "OpenAI işləməyəndə sistem OpenRouter-ə keçir və bunu agent çatında açıq deyir.",
+  "The agents use OpenAI gpt-6-luna. If it fails, the system switches to OpenRouter and says so openly in the agent chat.":
+    "Agentlər OpenAI gpt-6-luna modelini istifadə edir. O işləməyəndə sistem OpenRouter-ə keçir və bunu agent çatında açıq deyir.",
   "The budget simulator only trims approved stops and never invents new places.":
     "Büdcə simulyatoru yalnız təsdiqlənmiş dayanacaqları çıxarır, heç vaxt yeni yer uydurmur.",
   "On Vercel the agents run inside the streaming request and every message goes through Postgres, so any server instance can serve the live stream.":
     "Vercel-də agentlər stream sorğusunun içində işləyir və hər mesaj Postgres-dən keçir, ona görə canlı axını istənilən server nüsxəsi verə bilir.",
   "A public demo spends real LLM money, so daily trip caps and rate limits are stored in the database and survive restarts.":
     "Açıq demo real LLM pulu xərcləyir, ona görə gündəlik səyahət limitləri və sorğu limitləri bazada saxlanır və restartdan sonra da qalır.",
+  "Devices without WebGL 2, or too slow for the 3D city, get a flat map with the same features.":
+    "WebGL 2 olmayan və ya 3D şəhər üçün zəif olan cihazlar eyni funksiyaları olan düz xəritə alır.",
+  "GitHub Actions runs the backend and frontend tests and the build on every pull request. No test calls a paid API.":
+    "GitHub Actions hər pull request-də backend və frontend testlərini və build-i işlədir. Heç bir test pullu API çağırmır.",
+  "Parleyway start page: a 3D view of Istanbul at sunset with the agreed route and the price of each stop":
+    "Parleyway başlanğıc səhifəsi: gün batanda İstanbulun 3D görünüşü, razılaşdırılmış marşrut və hər yerin qiyməti",
+  "A finished Istanbul trip: the day's route on the 3D city map, with the timetable and the bar of the day":
+    "Hazır İstanbul səyahəti: 3D şəhər xəritəsində günün marşrutu, cədvəl və gün zolağı",
+  "Parleyway on a phone: the start page and a finished trip side by side":
+    "Parleyway telefonda: başlanğıc səhifəsi və hazır səyahət yan-yana",
   "Plan studying abroad with numbers you can trace to a source.":
     "Xaricdə təhsili mənbəyinə qədər izlənə bilən rəqəmlərlə planla.",
   "Students compare universities by headline tuition, but the real cost includes living, insurance, visa and transport, and scholarships change the picture completely. The information is scattered, and AI tools often make figures up.":

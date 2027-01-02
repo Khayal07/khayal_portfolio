@@ -6,10 +6,12 @@ import Image from "next/image";
 
 export function Gallery({
   images,
+  alts,
   title,
   sizes = "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw",
 }: {
   images: string[];
+  alts?: string[];
   title: string;
   sizes?: string;
 }) {
@@ -64,7 +66,7 @@ export function Gallery({
         <Image
           key={src}
           src={src}
-          alt={`${title} screenshot ${i + 1}`}
+          alt={alts?.[i] ?? `${title} screenshot ${i + 1}`}
           fill
           draggable={false}
           sizes={sizes}

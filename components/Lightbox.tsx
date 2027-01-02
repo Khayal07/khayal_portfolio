@@ -8,13 +8,14 @@ import { useI18n } from "@/components/LanguageProvider";
 
 interface LightboxProps {
   images: string[];
+  alts?: string[];
   title: string;
   index: number;
   onChange: (index: number) => void;
   onClose: () => void;
 }
 
-export function Lightbox({ images, title, index, onChange, onClose }: LightboxProps) {
+export function Lightbox({ images, alts, title, index, onChange, onClose }: LightboxProps) {
   const { t } = useI18n();
   const count = images.length;
   const touchStart = useRef<number | null>(null);
@@ -88,7 +89,7 @@ export function Lightbox({ images, title, index, onChange, onClose }: LightboxPr
             onClick={(event) => event.stopPropagation()}
             key={images[index]}
             src={images[index]}
-            alt={`${title} screenshot ${index + 1}`}
+            alt={alts?.[index] ?? `${title} screenshot ${index + 1}`}
             fill
             sizes="(min-width: 1200px) 1152px, 100vw"
             quality={90}

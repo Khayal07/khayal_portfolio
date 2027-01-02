@@ -24,6 +24,8 @@ export interface Project {
   demo?: string;
   /** Screenshots under public/projects/, 16:10 works best */
   images?: string[];
+  /** Alt text for each image, in the same order */
+  imageAlts?: string[];
   /** Architecture sketch shown on the card's first tab */
   diagram?: Diagram;
   category: ProjectCategory;
@@ -112,7 +114,7 @@ export const portfolio = {
     stack: ["Python", "FastAPI", "LangChain", "PostgreSQL", "pgvector", "ChromaDB", "Docker", "Next.js", "scikit-learn"],
     paragraphs: [
       "I'm a Computer Engineering student at ASOIU and a graduate of the Div Academy AI Engineering program. I build AI systems end to end: retrieval pipelines, multi-agent backends, and the APIs and interfaces around them.",
-      "Recent work includes Parleyway, where four agents plan a trip together and stream their progress over SSE; Study Cost Planner, a multi-agent cost estimator grounded in cited sources; and Misremember, a semantic search engine that finds media from vague descriptions. My default stack is Python, FastAPI, PostgreSQL with pgvector, and Docker.",
+      "Recent work includes Parleyway, where four agents negotiate a city trip live and put the route on a 3D map of the city; Study Cost Planner, a multi-agent cost estimator grounded in cited sources; and Misremember, a semantic search engine that finds media from vague descriptions. My default stack is Python, FastAPI, PostgreSQL with pgvector, and Docker.",
       "Right now I'm strengthening the math behind machine learning at AI Academy and I'm open to AI engineering roles and projects.",
     ],
   },
@@ -346,14 +348,19 @@ export const portfolio = {
       slug: "parleyway",
       title: "Parleyway — AI Multi-Agent Travel Planner",
       description:
-        "Four agents plan a trip together: Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner builds the timed route. The negotiation streams live over SSE onto an interactive map.",
-      tech: ["FastAPI", "React", "PostgreSQL", "SSE", "Leaflet", "OpenStreetMap", "Vercel"],
+        "Four AI agents negotiate a city trip: Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner builds the timed route. You watch it live, then see the route on a 3D map of the city, in the real daylight of each hour.",
+      tech: ["FastAPI", "React", "PostgreSQL", "SSE", "MapLibre GL", "OpenStreetMap", "Vercel"],
       github: "https://github.com/Khayal07/Parleyway",
       demo: "https://parleyway.vercel.app",
       images: [
-        "/projects/parleyway.jpg",
-        "/projects/parleyway-negotiation.jpg",
-        "/projects/parleyway-landing.jpg",
+        "/projects/parleyway-home.jpg",
+        "/projects/parleyway-trip.jpg",
+        "/projects/parleyway-phone.jpg",
+      ],
+      imageAlts: [
+        "Parleyway start page: a 3D view of Istanbul at sunset with the agreed route and the price of each stop",
+        "A finished Istanbul trip: the day's route on the 3D city map, with the timetable and the bar of the day",
+        "Parleyway on a phone: the start page and a finished trip side by side",
       ],
       diagram: {
         nodes: [

@@ -90,6 +90,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
   const prev = index > 0 ? projects[index - 1] : null;
   const next = index < projects.length - 1 ? projects[index + 1] : null;
   const images = project.images ?? [];
+  const alts = project.imageAlts?.map(t);
 
   const buttonBase =
     "focus-ring inline-flex items-center gap-2 rounded-md px-4 py-2.5 text-sm font-medium transition-colors duration-200";
@@ -210,7 +211,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
                   <div className="relative aspect-[16/10]">
                     <Image
                       src={src}
-                      alt={`${project.title} screenshot ${i + 1}`}
+                      alt={alts?.[i] ?? `${project.title} screenshot ${i + 1}`}
                       fill
                       sizes="(min-width: 1024px) 480px, (min-width: 640px) 50vw, 100vw"
                       quality={90}
@@ -224,6 +225,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
           {openShot !== null && (
             <Lightbox
               images={images}
+              alts={alts}
               title={t(project.title)}
               index={openShot}
               onChange={setOpenShot}

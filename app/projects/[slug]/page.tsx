@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url: `/projects/${project.slug}`,
       title,
       description: details.tagline,
-      images: project.images?.[0] ? [{ url: project.images[0] }] : undefined,
+      images: project.images?.[0] ? [{ url: project.images[0], alt: project.imageAlts?.[0] }] : undefined,
     },
   };
 }

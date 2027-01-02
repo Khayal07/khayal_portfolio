@@ -80,7 +80,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 </span>
               </button>
             ) : (
-              hasImages && <Gallery images={images} title={project.title} />
+              hasImages && <Gallery images={images} alts={project.imageAlts?.map(t)} title={project.title} />
             )}
           </div>
         </div>

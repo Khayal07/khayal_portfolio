@@ -172,7 +172,7 @@ export const projectDetails: Record<string, ProjectDetails> = {
       "Anyone curious how multi-agent systems resolve conflicts",
     ],
     idea:
-      "Give each concern its own agent. Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner turns the approved plan into a timed route. The whole negotiation streams live to the user, and the result is drawn on an interactive map.",
+      "Give each concern its own agent. Interest proposes places, Budget and Logistics object when the plan breaks the budget or the schedule, and Planner turns the approved plan into a timed route. The whole negotiation streams live to the user, and the result is drawn on a 3D map of the city.",
     steps: [
       {
         title: "Trip request",
@@ -200,20 +200,20 @@ export const projectDetails: Record<string, ProjectDetails> = {
       },
       {
         title: "Planner builds the route",
-        text: "The approved plan becomes a timed daily schedule, streamed over SSE and shown on the map.",
+        text: "The approved plan becomes a timed daily schedule, streamed over SSE and shown on the 3D map.",
         lit: ["p", "s"],
         flow: [[["b", "p"], ["l", "p"]], [["p", "s"]]],
       },
     ],
     features: [
       "Live agent chat with proposals, objections and approvals as they happen",
-      "Each day's route on the map in its own colour, with a route animation",
+      "3D city map with the route on it, lit by the real sun of that place and hour",
       "Budget simulator with an A/B comparison of the current and a cheaper plan",
       "Drag-and-drop itinerary editing with automatic re-timing",
-      "Read-only share links",
-      "EN / AZ interface; agents reply in the selected language",
-      "Click a stop in the itinerary and the map flies to it",
-      "Landing page with an animated sample negotiation that plays when it scrolls into view",
+      "Read-only share links that the owner can turn off",
+      "EN / AZ interface; agents reply in the language the trip was started in",
+      "Glass panels over the map; drag the bar of the day and the clock, the camera and the daylight move with it",
+      "A real Istanbul run on the start page that anyone can replay without an account",
     ],
     metrics: [
       { value: "4", label: "agents" },
@@ -223,12 +223,14 @@ export const projectDetails: Record<string, ProjectDetails> = {
     ],
     decisions: [
       "Cost and distance checks run in code; the LLM only writes proposals and short messages, which keeps token cost low.",
-      "If OpenAI fails, the system switches to OpenRouter and says so openly in the agent chat.",
+      "The agents use OpenAI gpt-6-luna. If it fails, the system switches to OpenRouter and says so openly in the agent chat.",
       "The budget simulator only trims approved stops and never invents new places.",
       "On Vercel the agents run inside the streaming request and every message goes through Postgres, so any server instance can serve the live stream.",
       "A public demo spends real LLM money, so daily trip caps and rate limits are stored in the database and survive restarts.",
+      "Devices without WebGL 2, or too slow for the 3D city, get a flat map with the same features.",
+      "GitHub Actions runs the backend and frontend tests and the build on every pull request. No test calls a paid API.",
     ],
-    run: "docker compose up --build",
+    run: "cp .env.example .env && docker compose up --build",
   },
 
   "study-cost-planner": {
